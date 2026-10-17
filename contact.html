@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Your School Name</title>
+  <meta name="description" content="Contact Your School Name: address, phone, email, office hours and enquiry form. Demo website by Raymelz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <div class="page-hero">
+    <div class="wrap">
+      <div>
+        <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+        <h1>We'd love to hear from you 👋</h1>
+        <p>Questions about admissions, fees or transport? Reach us by phone, WhatsApp or the enquiry form. We reply within one working day.</p>
+        <div class="note"><b>Raymelz note:</b> Enquiries from this form go straight to your school's email and WhatsApp.</div>
+      </div>
+      <div class="hero-pic"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80" alt="School building"></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap contact-grid">
+      <div class="c-cards" data-stagger>
+        <div class="c-card"><span class="ci c-coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>Campus address</b><span>School Road, Your Area,<br>Your City, State – 600001</span></div></div>
+        <div class="c-card"><span class="ci c-sky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.8 2z"/></svg></span><div><b>Phone</b><a href="tel:+919876543210">Admissions: +91 98765 43210</a><a href="tel:+914412345678">Office: +91 44 1234 5678</a></div></div>
+        <div class="c-card"><span class="ci c-mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span><div><b>Email</b><span>admissions@yourschool.edu.in</span><span>info@yourschool.edu.in</span></div></div>
+        <div class="c-card"><span class="ci c-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><b>Office hours</b><span>Mon – Fri: 8:00 AM – 4:00 PM</span><span>Saturday: 9:00 AM – 1:00 PM</span></div></div>
+      </div>
+
+      <div class="apply-card reveal">
+        <h2 style="font-size:28px;margin-bottom:4px">Send an enquiry</h2>
+        <p style="color:var(--muted);margin-bottom:22px">Book a campus tour or ask us anything.</p>
+        <form class="js-form">
+          <div class="form-grid">
+            <div class="field"><label>Parent name *</label><input required placeholder="Your name"></div>
+            <div class="field"><label>Mobile *</label><input type="tel" required placeholder="+91"></div>
+            <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+            <div class="field"><label>Purpose</label><select><option>Admission enquiry</option><option>Book a campus tour</option><option>Fee / transport query</option><option>Careers</option><option>Other</option></select></div>
+            <div class="field full"><label>Message</label><textarea placeholder="How can we help?"></textarea></div>
+          </div>
+          <div class="form-nav"><span></span><button class="btn btn-sun" type="submit">Send Enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+        </form>
+        <div class="form-ok">
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></div>
+          <h3>Thank you!</h3>
+          <p>We've received your enquiry and will get back to you within one working day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap"><div class="map reveal"><iframe src="https://www.google.com/maps?q=Chennai,India&output=embed" loading="lazy" title="School location" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
