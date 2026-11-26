@@ -75,7 +75,7 @@ function extras() {
   <div class="toast" id="toast"></div>
   <div class="ribbon" id="ribbon">
     <span class="r-text"><b>Demo website by Raymelz.</b> <span>Want a site like this for your school?</span></span>
-    <a class="r-go" href="https://raymelz.com/contact/" target="_blank" rel="noopener">Get yours</a>
+    <a class="r-go" href="https://wa.me/918681069650?text=Hi%20Raymelz%2C%20I%20saw%20your%20school%20demo%20website.%20I'd%20like%20one%20for%20my%20school." target="_blank" rel="noopener">WhatsApp us</a>
     <button aria-label="Hide" id="ribbonClose">${I.close.replace('<svg', '<svg width="14" height="14"')}</button>
   </div>
 
